@@ -14,7 +14,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/mufasa-dln/llm-gateway-proxy/proxy"
+	"github.com/Betsegaw-hp/llm-gateway-proxy/proxy"
 )
 
 func env(key, def string) string {

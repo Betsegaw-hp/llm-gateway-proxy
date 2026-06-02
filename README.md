@@ -14,7 +14,7 @@ Originally built for [exe.dev](https://exe.dev) VMs where the gateway lives at
 Import the `proxy` package and mount the handler anywhere in your HTTP mux:
 
 ```go
-import "github.com/mufasa-dln/llm-gateway-proxy/proxy"
+import "github.com/Betsegaw-hp/llm-gateway-proxy/proxy"
 
 h, err := proxy.New(
     "http://169.254.169.254/gateway/llm/anthropic",
@@ -50,7 +50,7 @@ r.Any("/v1/anthropic/*path", gin.WrapH(h))
 ### Install
 
 ```bash
-go install github.com/mufasa-dln/llm-gateway-proxy/cmd/llm-gateway-proxy@latest
+go install github.com/Betsegaw-hp/llm-gateway-proxy/cmd/llm-gateway-proxy@latest
 ```
 
 ### Environment variables

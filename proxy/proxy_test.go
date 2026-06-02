@@ -5,7 +5,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/mufasa-dln/llm-gateway-proxy/proxy"
+	"github.com/Betsegaw-hp/llm-gateway-proxy/proxy"
 )
 
 // captureRequest records the last request received by the fake upstream.
